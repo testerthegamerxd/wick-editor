@@ -28,11 +28,76 @@
 
 #canvas-container-wrapper {
   border-left: $editor-outline-padding solid $editor-primary-outline;
+  position: relative;
 }
 
 canvas[resize] {
     width: 100%;
     height: 100%;
+}
+
+.reference-video-overlay {
+  position: absolute;
+  z-index: 1;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.reference-video-controls {
+  position: absolute;
+  z-index: 3;
+  top: 8px;
+  left: 16px;
+  max-width: calc(100% - 24px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  color: #fff;
+  background: rgba(25, 25, 25, .9);
+  border-radius: 4px;
+}
+
+.reference-video-file-input {
+  display: none;
+}
+
+.reference-video-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.reference-video-name {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.reference-video-button {
+  border: 0;
+  border-radius: 3px;
+  padding: 4px 7px;
+  color: #fff;
+  background: #3b3b3b;
+}
+
+.reference-video-button:hover {
+  background: #555;
+}
+
+.reference-video-options input[type="range"] {
+  width: 100px;
+}
+
+.reference-video-opacity {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
 }
 
 .drag-drop-overlay {
